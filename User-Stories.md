@@ -47,6 +47,8 @@
 - I have to convince my parents to let me go there
 - Berlin is more criminal than Frankfurt
 
+### Percentage: 22,2 %
+
 ## Frankfurt
 ### Pro
 
@@ -59,6 +61,8 @@
 - it's boring, because I know the city
 - I want to meet new people
 
+### Percentage: 44,4 %
+
 ## Cologne
 ### Pro
 
@@ -70,3 +74,5 @@
 
 - far away from home
 - I have to convince my parents to let me go there
+
+### Percentage: 33,3 %
